@@ -3,7 +3,7 @@
 A modern, fully responsive one-page agency website built for the **Digital Heroes Web Development Internship – Task A**.
 
 ## 🌐 Live Demo
-https://northpeak-digital-website-24sn.vercel.app/
+https://northpeak-digital-website.vercel.app/
 
 ## 📌 Features
 
@@ -52,7 +52,6 @@ https://northpeak-digital-website-24sn.vercel.app/
 ├── index.html
 ├── css/
 ├── js/
-
 ```
 
 ## 🎯 Highlights
